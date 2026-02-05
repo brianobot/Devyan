@@ -17,7 +17,7 @@
 
 ## Requirements
 
-- Python 3.7+
+- Python 3.7+ <= 3.12 [Some dependencies for compile rust binaries are not supported beyond 3.12 atm]
 - `requests` library
 - `langchain` library
 - `python-decouple` library
@@ -34,7 +34,7 @@
 
 2. Create a virtual environment:
     ```sh
-    python -m venv venv
+    python3.12 -m venv venv
     source venv/bin/activate  # On Windows use `venv\Scripts\activate`
     ```
 
@@ -71,7 +71,7 @@
 ```plaintext
 devain/
 │
-│ 
+│
 ├── tools/
 │   ├── __init__.py
 │   ├── file_write.py
